@@ -7,5 +7,5 @@ Table of content
 - How to publish a Project?
 - Which information is required to be able to publish to the IATI registry?
 - How do I manage Users on my account?
-- Get to know my Dashboard and Features
+- Get to know my Dashboard
 
