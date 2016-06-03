@@ -39,3 +39,14 @@ In the **transaction** form, you will can fill following information
 ### 6. Receiver Organisation
 
    This is the name of the organisation receiving the money from the transaction.
+
+After you have added transactions, you will be redirected to the Project overview page.
+
+# Add/Edit another Transaction
+
+When you hover over a type of Transaction, you will see a pen icon to the right. Please click on it; it will take to the form where you can
+
+1. **Add Another Transaction** by clicking on a add button which you can find above the **Save** button.
+2. You can edit the transaction information and click on **Save** to save the changes you made.
+
+> Great Work! Now you know how to add, edit and delete transactions. Learn [[How to publish project?]]
