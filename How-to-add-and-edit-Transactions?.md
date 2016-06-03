@@ -44,9 +44,19 @@ After you have added transactions, you will be redirected to the Project overvie
 
 # Add/Edit another Transaction
 
-When you hover over a type of Transaction, you will see a pen icon to the right. Please click on it; it will take to the form where you can
+When you hover over a type of Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form where you can
 
 1. **Add Another Transaction** by clicking on a add button which you can find above the **Save** button.
 2. You can edit the transaction information and click on **Save** to save the changes you made.
+
+# Delete Transaction
+
+There are two ways to delete transaction.
+
+1. **To delete a single transaction**
+   Hover over a type of Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form of that transaction type. In the form, you will find a bin icon. If you click on this bin icon, the particular transaction will be deleted.
+
+2. **To completely delete all of the transaction of a particular type**
+   Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type.
 
 > Great Work! Now you know how to add, edit and delete transactions. Learn [[How to publish project?]]
