@@ -6,6 +6,6 @@ Welcome to the Tanzanian AidStream user guide!
 ### 2. [[How to set up your Organisation account?]]
 ### 3. [[How to add and edit a Project?]]
 ### 4. [[How to add and edit Transactions?]]
-### 5. [[How to publish a Project?]]
+### 5. [[How to publish Project?]]
 
 # [[Get to know my Dashboard]]
