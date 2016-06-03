@@ -69,7 +69,10 @@ If you choose to leave this option as ‘**No**’, you will have to manually pu
 There are two fields of information which you can set the same for all of your projects. By setting these fields to default values under the **Default Values** section, you will not have to re-enter them each time you add a new project.
 
 The two fields are,
+
 1. **Default currency**
 2. **Default language**
 
 You can always override these information for a project by using the **Override Activity Default** option which you will find on the project overview page on the top right of the page.
+
+> Now that you have set up your account and all ready to publish your project data to the IATI Registry, learn [[How to add and edit a Project?]]
