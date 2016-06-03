@@ -21,5 +21,3 @@ If you have selected '**No**' option for **Automatically update option** in the 
 If your project could not be published to the registry, an error message will be shown. For more information or how to respond to error messages, please email AidStream support@aidstream.org.
 
 > Congratulation! Now you know how to publish your project's data to the IATI Registry.
-
-Click here to go back to the User Guide ([[Home]])
