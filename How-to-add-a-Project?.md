@@ -109,6 +109,8 @@ This is annual reports of the project. This will be mapped to the document-link 
 
 After you have added these information, you will be taken to the project's overview page.
 
+# Add a transaction
+
 In this overview page, you can find options to add **Transactions**. You can add **transactions** of following types:
 
 ### 1. Disbursement
