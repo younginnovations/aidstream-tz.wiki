@@ -56,7 +56,9 @@ You will need to copy your API Key and paste it into the correct field in AidStr
 ### Automatically update option
 
 You will be asked if you want AidStream to automatically update the IATI Registry with the changes you make to any of your projects in AidStream.
+
 To enable automatic updates, select the ‘**Yes**’ option in the AidStream settings page (see above). 
+
 If you choose to leave this option as ‘**No**’, you will have to manually publish files from AidStream to the IATI Registry. The IATI XML files will be created for you, but you will have to follow these steps to ensure publication to IATI:
 1. Select **Published files** in the sidebar menu on the left of your screen.
 2. Once this page opens, select the XML file/s you want to publish to the Registry
