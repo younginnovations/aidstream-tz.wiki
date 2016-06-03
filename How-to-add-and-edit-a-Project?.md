@@ -108,3 +108,12 @@ This is annual reports of the project. This will be mapped to the document-link 
    This is the link of the annual report. The system allows the organisations to upload the document, get the link and put it in the system. The organisations may also upload the document in their website, dropbox or other online services and put that link in this field.
 
 After you have added these information, you will be taken to the project's overview page.
+
+# Edit a project
+
+There are two ways to edit a project.
+
+1. Click on **Project** from the left menu. This will take you to the list of projects. Under the Actions column, you will find a pen icon. Please click on this icon and this will take you to the form where you can edit your project's general information.
+2. In the **project overview** page, you can find a edit button on right of the project title. Please click on this to get to the form where you can edit your project's general information.
+
+> Great! now you know how to add and edit a project. Learn [[how to add and edit Transactions]]
