@@ -5,6 +5,8 @@ To add a project,
 1. Click on **'Add a Project'** on top right of your screen.
 2. If you haven't added any project, you will also find a blue **'Add a Project'** button in the **Projects** page.
 
+![add-project](https://cloud.githubusercontent.com/assets/8123056/15800204/a2f9e326-2a92-11e6-9424-df4415b76653.png)
+
 This will open up a form for you to add **general information** about the project. The **general information** about a project includes:
 
 ### 1. Project Identifier
