@@ -6,13 +6,17 @@ The initial state of the project data is always in the draft state. It can be ch
 
 After clicking the "Mark as Completed" Button, the state of the activity data changes to completed.
 
-Then click on the "Mark as verified" button and then the "Mark as published" button to publish your files to the IATI Registry. You will see a message to confirm that you want to publish your project file to the IATI Registry, after you click on **'Yes'**, an IATI XML file will be generated. To see the file, you can go to the **'published files'** section by clicking the link on the left of the AIdStream page. To view the file, click on the XML file link and the data will appear in an XML format, which the format used in the IATI Registry.
+Then click on the "Mark as verified" button and then the "Mark as published" button to publish your files to the IATI Registry. You will see a message to confirm that you want to publish your project file to the IATI Registry, after you click on **'Yes'**, an IATI XML file will be generated. To see the file, you can go to the **'published files'** section by clicking the link on the left of the AidStream page. To view the file, click on the XML file link and the data will appear in an XML format, which the format used in the IATI Registry.
 
 Even if the project is in **Published** state, the project might not be published to the IATI Registry. This depends on the **Automatically update option** in the settings page.
 
 If you have selected '**Yes**' option for **Automatically update option** in the settings page, the project will be published to the IATI registry when the status is changed to **Published**. You can also check your organisation's page on the IATI Registry to make sure that the project file is there - the page is updated instantly. If you already have the IATI Registry page open, make sure you click on the refresh button in your browser.
 
-If you have selected '**No**' option for **Automatically update option** in the settings page, you will have to manually publish files from AidStream to the IATI Registry. The IATI XML files will be created for you, but you will have to follow these steps to ensure publication to IATI:
+If you have selected '**No**' option for **Automatically update option** in the settings page, you will have to manually publish files from AidStream to the IATI Registry. The IATI XML files will be created for you, but you will have to manually publish this file to the IATI Registry.
+
+# Manually publish project
+
+Please follow these steps to ensure publication to IATI:
 
 1. Select **Published files** in the sidebar menu on the left of your screen.
 2. Once this page opens, select the XML file/s you want to publish to the Registry
