@@ -1,1 +1,1 @@
-[Go back to User Guide]([[Home]])
+[Go back to User Guide](https://github.com/younginnovations/aidstream-tz/wiki)
