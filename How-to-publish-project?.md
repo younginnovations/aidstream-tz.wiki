@@ -1,3 +1,5 @@
+# Publishing Workflow
+
 Once you have added all the information in a project, you must mark the activity as **'completed'**. This process can be carried out from the project overview page. 
 
 <project overview page image>
