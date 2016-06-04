@@ -1,0 +1,83 @@
+# Add Budget
+
+In the project overview page, you can find option to add **Budget**. The **Budget** has the following information:
+
+### 1. Budget start date
+
+   The start of the budget period.
+
+### 2. Budget end date
+
+   The end of the budget period.
+
+### 3. Amount
+
+   This is the amount of the budget for the project.
+
+### 4. Currency
+
+   This is the currency of the budget amount.
+ 
+# Add transaction
+
+In the project overview page, you can find options to add **Transactions**. You can add **transactions** of following types:
+
+### 1. Disbursement
+
+   If the funds is outgoing funds that are placed at the disposal of a receiver organisation, or funds transferred between two separately reported activities, they can reported under this transaction.
+
+### 2. Expenditure
+
+   If the funds is outgoing funds that are spent on goods and services for the project, they can reported under this transaction. 
+
+### 3. Incoming Funds
+
+   If the funds are received for use on the project by the organisation, they can report the fund coming under this transaction.
+
+In the **transaction** form, you will can fill following information
+
+### 1. Transaction Reference
+
+   This is the internal reference linking this transaction back to your financial management system to keep track of your transactions.
+
+### 2. Transaction Date
+
+   This is the date on which transaction occurs.
+
+### 3. Amount
+
+   This is the amount of the transaction that the organisation has received from the funding organisation.
+
+### 4. Currency
+
+   This is the currency of the transaction.
+
+### 5. Description
+
+   This is the description of the transaction.
+
+### 6. Receiver Organisation
+
+   This is the name of the organisation receiving the money from the transaction.
+
+After you have added transactions, you will be redirected to the Project overview page.
+
+# Add/Edit another Budget/Transaction
+
+When you hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form where,
+
+1. You can **Add Another Budget/Transaction** by clicking on a add button which you can find above the **Save** button.
+2. You can also **edit** the transaction information you have already added.
+3. After you have added budget/transactions and/or edited budget/transaction information, click on the blue **Save** button to save the changes you made.
+
+# Delete Budget/Transaction
+
+There are two ways to delete budget/transaction.
+
+1. **To delete a single budget/transaction**
+   Hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form of that transaction type. In the form, you will find a bin icon. If you click on this bin icon, the particular transaction will be deleted.
+
+2. **To completely delete all of the Budget/Transaction of a particular type**
+   Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type.
+
+> Great Work! You have learnt how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
