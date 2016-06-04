@@ -9,4 +9,4 @@
 
 [[How to publish Project?]]  
 
-## Get to know your Dashboard
+## [[Get to know the Dashboard]]
