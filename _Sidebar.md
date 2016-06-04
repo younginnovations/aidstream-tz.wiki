@@ -6,7 +6,7 @@
 
 [[How to add and edit a Project?]]  
 
-[[How to add and edit Transactions?]]  
+[[How to manage Budgets and Transactions?]]  
 
 [[How to publish Project?]]
 
