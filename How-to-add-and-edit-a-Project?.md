@@ -165,4 +165,4 @@ There are two ways to edit a project.
 
 ![edit2](https://cloud.githubusercontent.com/assets/8123056/15800374/d638c352-2a96-11e6-9202-d6db8c286124.png)
 
-> Great! now you know how to add and edit a project. Next [learn how to add Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F)
+> Great! now you know how to add and edit a project. Next [learn how to add Budgets and Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F)
