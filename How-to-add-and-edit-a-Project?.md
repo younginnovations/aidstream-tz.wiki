@@ -2,8 +2,8 @@
 
 To add a project,
 
-1. Hover over **'Add a New Project'** on top right of your dashboard
-2. Click on **'Add Project Manually'**
+1. Click on **'Add a Project'** on top right of your screen.
+2. If you haven't added any project, you will also find a blue **'Add a Project'** button in the **Projects** page.
 
 This will open up a form for you to add **general information** about the project. The **general information** about a project includes:
 
