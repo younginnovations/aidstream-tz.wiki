@@ -28,7 +28,7 @@ The steps you have to follow to manually publish your XML file are as follows:
    32. View/Edit user information
    33. Delete user
 
-You can learn more about user management on "[[How to manage user in my account?]]".
+You can learn more about user management on [[How to manage user in my account?]].
 
 ### 4. Settings
 
