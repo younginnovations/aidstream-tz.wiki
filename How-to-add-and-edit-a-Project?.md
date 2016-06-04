@@ -165,4 +165,13 @@ There are two ways to edit a project.
 
 ![edit2](https://cloud.githubusercontent.com/assets/8123056/15800374/d638c352-2a96-11e6-9202-d6db8c286124.png)
 
-> Great! now you know how to add and edit a project. Next [learn how to add Budgets and Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F)
+# Delete a project
+
+To delete a project,
+
+1. Select **"Projects"** from the sidebar menu on the left of your screen. This will open a page with all of your projects listed.
+2. On the **Actions** column, click on the bin icon.
+
+![deleteproject](https://cloud.githubusercontent.com/assets/8123056/15800700/258eec8e-2aa0-11e6-9ef8-c6d34935a6e4.png)
+
+> Great! now you know how to add, duplicate, edit and delete a project. Next [learn how to add Budgets and Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F)
