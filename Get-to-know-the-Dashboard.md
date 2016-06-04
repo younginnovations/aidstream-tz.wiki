@@ -38,8 +38,8 @@ The steps you have to follow to manually publish your XML file are as follows:
    * IATI Registry Information
    * Automatically Update option
    * Default Values
-
-   You can learn more about these options on "[[How to set up your Organisation account?]]".
+   
+You can learn more about these options on "[[How to set up your Organisation account?]]".
 
 ### 5. User menu
    51. **My Profile**
