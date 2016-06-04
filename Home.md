@@ -8,4 +8,4 @@ Welcome to the Tanzanian AidStream user guide!
 4. [[How to add and edit Transactions?]]
 5. [[How to publish Project?]]
 
-[[Get to know my Dashboard]]
+[[Get to know the Dashboard]]
