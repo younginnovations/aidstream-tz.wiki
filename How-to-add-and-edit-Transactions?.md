@@ -1,4 +1,4 @@
-# Add a transaction
+# Add transaction
 
 In this overview page, you can find options to add **Transactions**. You can add **transactions** of following types:
 
