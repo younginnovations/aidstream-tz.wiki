@@ -7,6 +7,7 @@
 
 [[How to add and edit Transactions?]]  
 
-[[How to publish Project?]]  
+[[How to publish Project?]]
 
-## [[Get to know the Dashboard]]
+---
+### [[Get to know the Dashboard]]
