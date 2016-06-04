@@ -59,4 +59,4 @@ There are two ways to delete transaction.
 2. **To completely delete all of the transaction of a particular type**
    Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type.
 
-> Great Work! You have learnt how to add, edit and delete transactions. Now that you have added all the information related to a project, learn [[How to publish project?]]
+> Great Work! You have learnt how to add, edit and delete transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
