@@ -11,7 +11,9 @@ The dashboard has the following elements,
 
 ### 2. Published files
 
-   This is the page where you will find the IATI XML file containing all of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed in the "[[how to publish project?]]" page. The step you have to follow to manually publish your XML file are as follows:
+   This is the page where you will find the IATI XML file containing all of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed in the "[[how to publish project?]]" page.
+
+The step you have to follow to manually publish your XML file are as follows:
 
 
    21. Select **Published files** in the sidebar menu on the left of your screen.
