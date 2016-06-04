@@ -13,8 +13,7 @@ The dashboard has the following elements,
 
    This is the page where you will find the IATI XML file containing all of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed in the "[[how to publish project?]]" page.
 
-The step you have to follow to manually publish your XML file are as follows:
-
+The steps you have to follow to manually publish your XML file are as follows:
 
    21. Select **Published files** in the sidebar menu on the left of your screen.
    22. Once this page opens, select the XML file/s you want to publish to the Registry
@@ -22,7 +21,26 @@ The step you have to follow to manually publish your XML file are as follows:
 
 
 ### 3. Users
+
+   This is the page where you can manage users of your organisation account. There are three actions you can take,
+
+   31. Add a new user
+   32. View/Edit user information
+   33. Delete user
+
+   You can learn more about user management on "[[How to manage user in my account?]]".
+
 ### 4. Settings
+
+   This is the page containing the setting options of your account. They are,
+
+   * Reporting Organisation Information
+   * IATI Registry Information
+   * Automatically Update option
+   * Default Values
+
+   You can learn more about these options on "[[How to set up your Organisation account?]]".
+
 ### 5. User menu
    51. **My Profile**
    52. **Logout**
