@@ -16,4 +16,4 @@ When completing the registration form, you will be asked for an **Organisation U
 
 ![login](https://cloud.githubusercontent.com/assets/8123056/14168953/c95f4bcc-f744-11e5-8bcd-93d776f011ba.png)
 
-> Now that you are registered, Learn how to add organisation information to your account to start publishing your projects to the IATI registry. Learn [[How to set up your Organisation account?]]
+> Now that you are registered, [learn how to add organisation information to your account to start publishing your projects to the IATI registry]([[How to set up your Organisation account?]])
