@@ -44,10 +44,11 @@ After you have added transactions, you will be redirected to the Project overvie
 
 # Add/Edit another Transaction
 
-When you hover over a type of Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form where you can
+When you hover over a type of Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form where,
 
-1. **Add Another Transaction** by clicking on a add button which you can find above the **Save** button.
-2. You can edit the transaction information and click on **Save** to save the changes you made.
+1. You can **Add Another Transaction** by clicking on a add button which you can find above the **Save** button.
+2. You can also **edit** the transaction information you had already added.
+3. After you have added transactions and edited transaction information, click on the blue **Save** button to save the changes you made.
 
 # Delete Transaction
 
