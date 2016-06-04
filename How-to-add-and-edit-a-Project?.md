@@ -9,17 +9,23 @@ To add a project,
 
 This will open up a form for you to add **general information** about the project. The **general information** about a project includes:
 
-### 1. Project Identifier
+### 1. Project Identifier*
 
    The project identifier is the reference number that is assigned to the project by the organisation. This identifier is concatenated with organisation-identifier to generate unique IATI Identifier - which will be unique among all the projects (IATI activities) that will be published to the registry.
 
-### 2. Project Title
+   This is a required information.
+
+### 2. Project Title*
 
    This is the title of the project that the CSO has implemented or is implementing. This will be mapped with the Title element of the standard.
 
-### 3. General Description
+This is a required information.
+
+### 3. General Description*
 
    This is the general overview of the project. This will be mapped to the description of the IATI standard with the description type “General” (code=1).
+
+This is a required information.
 
 ### 4. Objectives
 
@@ -29,25 +35,33 @@ This will open up a form for you to add **general information** about the projec
 
    This is the details of groups that are intended to benefit from the project. This will be mapped to the description of the IATI standard with the description type “Target Groups” (code=3).
 
-### 6. Project Status
+### 6. Project Status*
 
    This is the current status of the project being entered. This will list 6 options as defined in the [ActivityStatus codelist](http://iatistandard.org/202/codelists/ActivityStatus/).
 
-### 7. Sector
+This is a required information.
+
+### 7. Sector*
 
    These are the thematic categories where the project is operating on. Tz AidStream will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
 
-### 8. Start Date
+This is a required information.
+
+### 8. Start Date*
 
    This is the start date of the project and will be mapped to the activity-date of the standard with the type “Actual Start” (code=2).
+
+This is a required information.
 
 ### 9. End Date
 
    This is the end date of the project and will be mapped to the activity-date of the standard with the type “Actual End” (code=4).
 
-### 10. Project Country
+### 10. Project Country*
 
    These are the countries where the project is being implemented. Tanzania will be the selected by default. There are Tanzania CSOs who are operating in neighbouring countries as well. They will be able to select the country of their working here.
+
+This is a required information.
 
 ### 11. Location
 
@@ -73,7 +87,7 @@ This will open up a form for you to add **general information** about the projec
 
    This is the type of the organisation. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by standard contains 10 types, for e.g. government, international NGO, private sector and so on.
 
-### 13. Implementing Organisation
+### 13. Implementing Organisation*
 
    There can be multiple funding organisations for a given project.
 
@@ -84,6 +98,8 @@ This will open up a form for you to add **general information** about the projec
   **2. Organisation Type**
 
    This is the type of the organisation. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by standard contains 10 types, for e.g. government, international NGO, private sector and so on.
+
+At-least one Implementing organisation must be entered.
 
 ### 14. Results/Outcomes Documents
 
@@ -109,7 +125,11 @@ This is annual reports of the project. This will be mapped to the document-link 
 
    This is the link of the annual report. The system allows the organisations to upload the document, get the link and put it in the system. The organisations may also upload the document in their website, dropbox or other online services and put that link in this field.
 
-After you have added these information, you will be taken to the project's overview page.
+> **Note:** Please keep in mind, the information marked with red asterisk "*" has to be filled out.
+
+![create activity](https://cloud.githubusercontent.com/assets/8123056/15800307/18577514-2a95-11e6-8127-47fc15094c59.png)
+
+After you have added these information, please click on the blue button that says, "**Create Project**" and then you will be redirected to the **project's overview page**.
 
 # Duplicate a project
 
@@ -117,6 +137,10 @@ You can also create a duplicate of an existing project. To duplicate a project,
 
 1. Select **"Projects"** from the sidebar menu on the left of your screen. This will open a page with all of your projects listed.
 2. On the **Actions** column, click on the paper icon.
+
+![duplicate](https://cloud.githubusercontent.com/assets/8123056/15800344/2c732fec-2a96-11e6-94e4-a37191f172d8.png)
+
+After the duplicate project is created, you will be greeted with a **success message**.
 
 The duplicated project contains all the information except:
 
@@ -134,6 +158,11 @@ The duplicated project contains all the information except:
 There are two ways to edit a project.
 
 1. Click on **Project** from the left menu. This will take you to the list of projects. Under the Actions column, you will find a pen icon. Please click on this icon and this will take you to the form where you can edit your project's general information.
+
+![edit1](https://cloud.githubusercontent.com/assets/8123056/15800364/91586512-2a96-11e6-9b5e-331a4829a7e2.png)
+
 2. In the **project overview** page, you can find a edit button on right of the project title. Please click on this to get to the form where you can edit your project's general information.
+
+![edit2](https://cloud.githubusercontent.com/assets/8123056/15800374/d638c352-2a96-11e6-9202-d6db8c286124.png)
 
 > Great! now you know how to add and edit a project. Next [learn how to add Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F)
