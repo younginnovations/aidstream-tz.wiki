@@ -1,1 +1,1 @@
-[Go back to User Guide](https://github.com/younginnovations/aidstream-tz/wiki)|[[Get to know my Dashboard]]
+[Go back to User Guide](https://github.com/younginnovations/aidstream-tz/wiki) | [[Get to know the Dashboard]]
