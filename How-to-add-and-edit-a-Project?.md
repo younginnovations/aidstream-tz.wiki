@@ -109,6 +109,23 @@ This is annual reports of the project. This will be mapped to the document-link 
 
 After you have added these information, you will be taken to the project's overview page.
 
+# Duplicate a project
+
+You can also create a duplicate of an existing project. To duplicate a project,
+
+1. Select **"Projects"** from the sidebar menu on the left of your screen. This will open a page with all of your projects listed.
+2. On the **Actions** column, click on the paper icon.
+3. When the project has been duplicated you will see a success message.
+
+The duplicated project contains all the information except:
+
+- Results/Outcomes Documents
+- Annual Reports
+- Transactions
+  + Disbursement
+  + Expenditure
+  + Incoming Funds
+
 # Edit a project
 
 There are two ways to edit a project.
