@@ -1,6 +1,8 @@
+![addmoney](https://cloud.githubusercontent.com/assets/8123056/15800489/f57fa0a6-2a9a-11e6-8adc-c0e5c00d8660.png)
+
 # Add Budget
 
-In the project overview page, you can find option to add **Budget**. The **Budget** has the following information:
+In the project overview page (see above), you can find option to add **Budget**. The **Budget** has the following information:
 
 ### 1. Budget start date
 
@@ -20,7 +22,7 @@ In the project overview page, you can find option to add **Budget**. The **Budge
  
 # Add transaction
 
-In the project overview page, you can find options to add **Transactions**. You can add **transactions** of following types:
+In the project overview page (see above), you can find options to add **Transactions**. You can add **transactions** of following types:
 
 ### 1. Disbursement
 
@@ -64,11 +66,17 @@ After you have added transactions, you will be redirected to the Project overvie
 
 # Add/Edit another Budget/Transaction
 
-When you hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form where,
+When you hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right.
 
-1. You can **Add Another Budget/Transaction** by clicking on a add button which you can find above the **Save** button.
-2. You can also **edit** the transaction information you have already added.
+![addanother](https://cloud.githubusercontent.com/assets/8123056/15800551/35492422-2a9c-11e6-8f40-332b02759c56.png)
+
+Please click on it; it will take to the form where,
+
+1. You can **edit** the transaction information you have already added.
+2. You can also **Add Another Budget/Transaction** by clicking on a add button which you can find above the **Save** button.
 3. After you have added budget/transactions and/or edited budget/transaction information, click on the blue **Save** button to save the changes you made.
+
+![edit-add](https://cloud.githubusercontent.com/assets/8123056/15800599/5a7aa8d2-2a9d-11e6-9231-ea1f406f8f65.png)
 
 # Delete Budget/Transaction
 
@@ -77,7 +85,11 @@ There are two ways to delete budget/transaction.
 1. **To delete a single budget/transaction**
    Hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form of that transaction type. In the form, you will find a bin icon. If you click on this bin icon, the particular transaction will be deleted.
 
+![delete2](https://cloud.githubusercontent.com/assets/8123056/15800665/3447544c-2a9f-11e6-993c-71aeb12ec82d.png)
+
 2. **To completely delete all of the Budget/Transaction of a particular type**
    Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type.
+
+![delete](https://cloud.githubusercontent.com/assets/8123056/15800652/ce772804-2a9e-11e6-8ef0-140ffc90b529.png)
 
 > Great Work! You have learnt how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
