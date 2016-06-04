@@ -23,4 +23,9 @@
    51. [Publishing workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#publishing-workflow)
    52. [Manually publish project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manually-publish-project)
 
+---
 [[Get to know the Dashboard]]
+
+[[User Management]]  
+
+[[How to manage my information?]] 
