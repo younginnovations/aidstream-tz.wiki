@@ -14,13 +14,13 @@
 
 4. [[How to add and edit Transactions?]]
 
-   41.[Add transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#add-transaction)
-   42.[Add/Edit another Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#addedit-another-transaction)
-   43.[Delete Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#delete-transaction)
+   41. [Add transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#add-transaction)
+   42. [Add/Edit another Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#addedit-another-transaction)
+   43. [Delete Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#delete-transaction)
 
 5. [[How to publish Project?]]
 
-   51.[Publishing workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#publishing-workflow)
-   52.[Manually publish project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manually-publish-project)
+   51. [Publishing workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#publishing-workflow)
+   52. [Manually publish project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manually-publish-project)
 
 [[Get to know the Dashboard]]
