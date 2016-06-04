@@ -28,7 +28,7 @@ The steps you have to follow to manually publish your XML file are as follows:
    32. View/Edit user information
    33. Delete user
 
-   You can learn more about user management on "[[How to manage user in my account?]]".
+You can learn more about user management on "[[How to manage user in my account?]]".
 
 ### 4. Settings
 
@@ -42,5 +42,16 @@ The steps you have to follow to manually publish your XML file are as follows:
 You can learn more about these options on "[[How to set up your Organisation account?]]".
 
 ### 5. User menu
+
+   When you hover over the user icon on the top right of your screen, you will get the following two options:
+
    51. **My Profile**
+
+   If you click on "**My Profile**", you will be taken to your profile page which displays your information and also the information of the organisation you are associated with. From your profile page you can do the following:
+   
+      * Edit information
+      * Change your account's password
+
    52. **Logout**
+
+   If you click on "**Logout**" you will logged out from your account and you will be taken to the [homepage](http://tz.aidstream.org)
