@@ -1,4 +1,4 @@
-The dashboard has the following elements,
+Dashboard has the following elements,
 
 ### 1. Projects
 
@@ -29,6 +29,10 @@ The steps you have to follow to manually publish your XML file are as follows:
    33. Delete user
 
 You can learn more about these on [[User Management]].
+
+### 4. Downloads
+
+   This is a feature that will download all your project's information in a single CSV file **on click**.
 
 ### 4. Settings
 
