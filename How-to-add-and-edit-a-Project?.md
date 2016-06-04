@@ -115,7 +115,6 @@ You can also create a duplicate of an existing project. To duplicate a project,
 
 1. Select **"Projects"** from the sidebar menu on the left of your screen. This will open a page with all of your projects listed.
 2. On the **Actions** column, click on the paper icon.
-3. When the project has been duplicated you will see a success message.
 
 The duplicated project contains all the information except:
 
