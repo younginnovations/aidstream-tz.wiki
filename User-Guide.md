@@ -24,7 +24,7 @@
    52. [Manually publish project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manually-publish-project)
 
 ---
-[[Get to know the Dashboard]]
+## [[Get to know the Dashboard]]
 
 [[User Management]]  
 
