@@ -125,7 +125,7 @@ The duplicated project contains all the information except:
   + Expenditure
   + Incoming Funds
 
-> **Note:**Please bear in mind that the projects must have unique **Project Identifier**.
+> **Note:** Please bear in mind that the projects must have unique **Project Identifier**.
 
 # Edit a project
 
