@@ -13,5 +13,5 @@
 ---
 ### [[Get to know the Dashboard]]  
 
-[[User Management]]
-[[How to manage my information?]]
+[[User Management]]  
+[[How to manage my information?]]  
