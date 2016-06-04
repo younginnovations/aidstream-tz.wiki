@@ -34,7 +34,7 @@ You can learn more about these on [[User Management]].
 
    This is a feature that will download all your project's information in a single CSV file **on click**.
 
-### 4. Settings
+### 5. Settings
 
    This is the page containing the setting options of your account. They are,
 
@@ -45,7 +45,7 @@ You can learn more about these on [[User Management]].
    
 You can learn more about these options on the page, [[How to set up your Organisation account?]].
 
-### 5. User menu
+### 6. User menu
 
    When you hover over the user icon on the top right of your screen, you will get the following two options:
 
