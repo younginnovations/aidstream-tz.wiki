@@ -1,4 +1,4 @@
-### User Guide    
+### [User Guide](https://github.com/younginnovations/aidstream-tz/wiki)    
 [[How to Register an Organisation account?]]  
 
 [[How to set up your Organisation account?]]  
