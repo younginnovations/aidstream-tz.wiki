@@ -12,11 +12,12 @@
    32. [Duplicate a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#duplicate-a-project)
    33. [Edit a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#edit-a-project)
 
-4. [[How to add and edit Transactions?]]
+4. [[How to manage Budgets and Transactions?]]
 
-   41. [Add transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#add-transaction)
-   42. [Add/Edit another Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#addedit-another-transaction)
-   43. [Delete Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F#delete-transaction)
+   40. [Add Budget](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-budget)
+   41. [Add Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-transaction)
+   42. [Add/Edit another Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#addedit-another-budgettransaction)
+   43. [Delete Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#delete-budgettransaction)
 
 5. [[How to publish Project?]]
 
