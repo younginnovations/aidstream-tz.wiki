@@ -116,4 +116,4 @@ There are two ways to edit a project.
 1. Click on **Project** from the left menu. This will take you to the list of projects. Under the Actions column, you will find a pen icon. Please click on this icon and this will take you to the form where you can edit your project's general information.
 2. In the **project overview** page, you can find a edit button on right of the project title. Please click on this to get to the form where you can edit your project's general information.
 
-> Great! now you know how to add and edit a project. Next [learn how to add Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F)
+> Great! now you know how to add and edit a project. Next [learn how to add Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-Transactions%3F)
