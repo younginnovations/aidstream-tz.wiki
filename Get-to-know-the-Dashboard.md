@@ -39,7 +39,7 @@ You can learn more about user management on "[[How to manage user in my account?
    * Automatically Update option
    * Default Values
    
-You can learn more about these options on "[[How to set up your Organisation account?]]".
+You can learn more about these options on the page, [[How to set up your Organisation account?]].
 
 ### 5. User menu
 
@@ -51,6 +51,8 @@ You can learn more about these options on "[[How to set up your Organisation acc
    
       * Edit information
       * Change your account's password
+
+Learn more about your information management on page, [[How to manage your information?]].
 
    52. **Logout**
 
