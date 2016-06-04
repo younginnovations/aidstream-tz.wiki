@@ -6,7 +6,7 @@ The initial state of the project data is always in the draft state. It can be ch
 
 After clicking the "Mark as Completed" Button, the state of the activity data changes to completed.
 
-Then click on the "Mark as verified" button and then the "Mark as published" button to publish your files to the IATI Registry. You will see a message to confirm that you want to publish your project file to the IATI Registry, after you click on **'Yes'**, an IATI XML file will be generated. To see the file, you can go to the **'published files'** section by clicking the link on the left of the AidStream page. To view the file, click on the XML file link and the data will appear in an XML format, which the format used in the IATI Registry.
+After the project information has been verified, click on the "Mark as verified" button and then the "Mark as published" button to publish your project. You will see a message to confirm that you want to publish your project, after you click on **'Yes'**, an IATI XML file will be generated. To see the file, you can go to the **'published files'** section by clicking the link on the left of the AidStream page. To view the file, click on the XML file link and the data will appear in an XML format, which the format used in the IATI Registry.
 
 Even if the project is in **Published** state, the project might not be published to the IATI Registry. This depends on the **Automatically update option** in the settings page.
 
