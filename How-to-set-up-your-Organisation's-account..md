@@ -6,7 +6,7 @@ You will need to establish your organisation's settings for the following catego
 
 * Reporting Organisation Information
 * IATI Registry Information
-* Automatically Update option
+* Automatic Update option
 * Default Values
 
 ### Reporting Organisation Information
@@ -53,7 +53,7 @@ Copy your API Key and paste it into the correct field in AidStream’s **IATI Re
 
 <Settings page image here>
 
-### Automatically Update option
+### Automatic Update option
 
 You will be asked if you want AidStream to automatically update the IATI Registry with the projects you add, or edits you make to your projects, in AidStream.
 
