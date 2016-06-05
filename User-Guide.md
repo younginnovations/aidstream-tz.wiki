@@ -11,7 +11,7 @@
    31. [[Add a project | How to Manage a Project#add-a-project]]
    32. [[Duplicate a project | How to Manage a Project#duplicate-a-project]]
    33. [[Edit a project | How to Manage a Project#edit-a-project]]
-   34. [[Override a project's 'Default Values' | How to Manage a Project#edit-a-project#override-a-projects-default-values]]
+   34. [Override a project's 'Default Values'](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-a-Project#override-a-projects-default-values)
 
 4. [[How to Manage Budgets and Transactions]]
 
