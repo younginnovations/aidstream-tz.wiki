@@ -1,4 +1,4 @@
-To be able to start publishing your project's data to the IATI registry, you need to set up your account. You can access the **Settings** page by clicking on **Settings** on the sidebar menu located on the left hand side of the screen.
+To start publishing your project data to the IATI registry, you need to add details to your new AidStream account. You can access the **Settings** page by clicking on **Settings** on the sidebar menu located on the left hand side of the screen.
 
 > **Please note:** You will _**not**_ be allowed to start publishing your organisation’s projects through AidStream until you enter all the required information.
 
