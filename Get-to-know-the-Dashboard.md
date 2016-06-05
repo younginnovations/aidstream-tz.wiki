@@ -13,7 +13,7 @@ Dashboard has the following elements,
 
 ### 2. Published files
 
-   This is the page where you will find the single IATI XML file containing each of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed on the "[[How to Publish Project]]" page.
+   This is the page where you will find the single IATI XML file containing each of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed on the "[[How to Publish Projects]]" page.
 
 The steps you have to follow to manually publish your XML file are as follows:
 
@@ -30,7 +30,7 @@ The steps you have to follow to manually publish your XML file are as follows:
    32. View/Edit User Information
    33. Delete User
 
-You can learn more about these by visiting our page about [[User Management]].
+You can learn more about these by visiting our [[User Management]] page.
 
 ### 4. Downloads
 
