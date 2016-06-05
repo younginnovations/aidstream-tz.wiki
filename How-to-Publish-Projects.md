@@ -38,4 +38,4 @@ Please follow these steps to ensure publication to IATI:
 
 If your project could not be published to the registry, an error message will be shown. For more information or how to respond to error messages, please email AidStream support@aidstream.org.
 
-> Congratulations! Now you know how to publish your project data to the IATI Registry.
+> Congratulations! Now you know how to publish your project data to the IATI Registry. But there is more on _AidStream Tanzania_, [[find out more | Get to know the dashboard]].
