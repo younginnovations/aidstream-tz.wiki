@@ -17,79 +17,79 @@ This will open up a form for you to add **general information** about the projec
 
 ### 2. Project Title*
 
-   This is the title of the project which the CSO has implemented or is implementing. This will be mapped with the Title element of the standard.
+   This is the title of the project which the CSO has implemented or is implementing. This will be the title of the IATI XML file for this project/activity.
 
 This field is required information.
 
 ### 3. General Description*
 
-   This is the general overview of the project. This will be mapped to the description of the IATI standard with the description type “General” (code=1).
+   This refers to the general overview of the project/activity.
 
 This field is required information.
 
 ### 4. Objectives
 
-   This is the specific objectives of the project. This will be mapped to the description of the IATI standard with the description type “Objectives” (code=2).
+   This refers to the specific objective/s of the project. This will be mapped to the description of the IATI standard with the description type “Objectives” (code=2).
 
 ### 5. Target Groups
 
-   This is the details of groups that are intended to benefit from the project. This will be mapped to the description of the IATI standard with the description type “Target Groups” (code=3).
+   This refers to the types of groups that are intended to benefit from the project.
 
 ### 6. Project Status*
 
-   This is the current status of the project being entered. This will list 6 options as defined in the [ActivityStatus codelist](http://iatistandard.org/202/codelists/ActivityStatus/).
+   This refers to the current status of the project/activity in question. You will be able to choose from 6 options as defined in the [ActivityStatus codelist](http://iatistandard.org/202/codelists/ActivityStatus/).
 
 This field is required information.
 
 ### 7. Sector*
 
-   These are the thematic categories where the project is operating. _AidStream Tanzania_ will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
+   These are the thematic sectors under which the project is operating. _AidStream Tanzania_ will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
 
 This field is required information.
 
 ### 8. Start Date*
 
-   This is the start date of the project and will be mapped to the activity-date of the standard with the type “Actual Start” (code=2).
+   This refers to the start date of the project.
 
 This field is required information.
 
 ### 9. End Date
 
-   This is the end date of the project and will be mapped to the activity-date of the standard with the type “Actual End” (code=4).
+   This refers to the end date of the project.
 
 ### 10. Project Country*
 
-   These are the countries where the project is being implemented. Tanzania will be the selected by default. There are Tanzania CSOs who are operating in neighbouring countries as well. They will be able to select the country of their working here.
+   This field requires information about which countries the project is being implemented in. Tanzania will be selected by default. There are Tanzanian CSOs who are operating in neighbouring countries as well; they will be able to select the additional country of their working here.
 
 This field is required information.
 
 ### 11. Location
 
-   The project location will the regions and districts for Tanzania only. If the organisation select different countries than Tanzania, the user will be able to add free text for region and district.
+   The project location will be the regions and districts of Tanzania only. If the organisation selects countries of operation other than Tanzania, the user will be able to add free text to describe the region and district.
 
   **1. Region**
 
-   These are the list of Tanzania regions from which the users will select the region where the project is operating. 
+   This is the list of Tanzanian regions from which users can select the region where the project/activity in question is operating. 
 
   **2. District**
 
-   Once the region is selected, the list of districts from that region will be listed. The organisation may select any number of districts from the list if the project is operating in those particular districts.
+   Once the region is selected, the list of districts from that region will be displayed. The organisation may select as many districts as they want from the list, if the project is operating in multiple districts.
 
 ### 12. Funding Organisation
 
-   This is the organisation which provides funds to the project. There can be multiple funding organisations for a given project.
+   There can be multiple funding organisations for a given project.
 
   **1. Organisation Name**
 
-   This is the name of the organisation who funded the project. 
+   This is the name of the organisation that funded the project. 
 
   **2. Organisation Type**
 
-   This is the type of the organisation. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by standard contains 10 types, for e.g. government, international NGO, private sector and so on.
+   This is the type of the organisation. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by IATI contains 10 organisation types, for e.g. government, international NGO, private sector and so on.
 
 ### 13. Implementing Organisation*
 
-   This is the organisation that physically carries out the project. There can be multiple funding organisations for a given project.
+   There can be multiple funding organisations for a given project.
 
   **1. Organisation Name**
 
