@@ -6,13 +6,13 @@
    23. [Automatically update option](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#automatically-udpate-option)
    24. [Default Values](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#default-values)
 
-3. [[How to add and edit a Project?]]
+3. [[How to Manage a Project]]
 
    31. [Add a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#add-a-project)
    32. [Duplicate a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#duplicate-a-project)
    33. [Edit a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#edit-a-project)
 
-4. [[How to manage Budgets and Transactions?]]
+4. [[How to Manage Budgets and Transactions]]
 
    40. [Add Budget](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-budget)
    41. [Add Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-transaction)
