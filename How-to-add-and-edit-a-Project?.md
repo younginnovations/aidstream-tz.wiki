@@ -174,4 +174,14 @@ To delete a project,
 
 ![deleteproject](https://cloud.githubusercontent.com/assets/8123056/15800700/258eec8e-2aa0-11e6-9ef8-c6d34935a6e4.png)
 
+# Override Project default values
+
+This is an option for you to override the default values for the project you are on. To do this,
+
+1. Click on "**Override Project Default values**" which you will find on the project overview page to the top right.
+2. It will take you to a form with **Default currency** and **Default language**, you can make changes here.
+3. Then click on the blue button that says, "**Override**".
+
+After you have done this, the default values for this project will be overridden from what you have set the values on the settings page.
+
 > Great! now you know how to add, duplicate, edit and delete a project. Next [learn how to add Budgets and Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F)
