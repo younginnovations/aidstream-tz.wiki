@@ -22,29 +22,30 @@ In the project overview page (see screenshot above), you will find the option to
  
 # Add transaction
 
-In the 'Project Overview' page (see above), you will find the option to add **Transactions**. You can add **transactions** of following types:
+In the 'Project Overview' page (see above), you will find the option to add different kinds of transactions. You can add "transactions" of following types:
 
 ### 1. Disbursement
 
-   If the funds is outgoing funds that are placed at the disposal of a receiver organisation, or funds transferred between two separately reported activities, they can reported under this transaction.
+   If, as part of your project activity, you disburse funds to a recipient government or organisation, or you transfer funds between two separately reported activities, they can be considered to fall under this transaction type.
 
 ### 2. Expenditure
 
-   If the funds is outgoing funds that are spent on goods and services for the project, they can reported under this transaction. 
+   Outgoing funds that are spent on goods and services for the project in question are considered to be expenditures and can reported under this transaction type. 
 
 ### 3. Incoming Funds
 
-   If the funds are received for use on the project by the organisation, they can report the fund coming under this transaction.
+  Funds received for use on the project itself, whether from an external or internal source, can be reported under this transaction type.
 
-In the **transaction** form, you will can fill following information
+
+In any of these **transaction** forms, you will have to provide the following information:
 
 ### 1. Transaction Reference
 
-   This is the internal reference linking this transaction back to your financial management system to keep track of your transactions.
+   This is your organisation's internal reference for the transaction, which links this transaction back to your financial management system and keeps track of your transactions.
 
 ### 2. Transaction Date
 
-   This is the date on which transaction occurs.
+   This is the date on which transaction itself took place.
 
 ### 3. Amount
 
