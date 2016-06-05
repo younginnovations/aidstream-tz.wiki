@@ -1,8 +1,8 @@
-To start publishing your project data to the IATI registry, you need to add details to your new AidStream account. You can access the **Settings** page by clicking on **Settings** on the sidebar menu located on the left hand side of the screen.
+To start publishing your project data to the IATI registry, you need to add details to your new AidStream account. To do so, open the **Settings** page; you can access this page by clicking on **Settings** in the sidebar menu located along the left hand side of the screen.
 
-> **Please note:** You will _**not**_ be allowed to start publishing your organisation’s projects through AidStream until you enter all the required information.
+> **Please note:** You will _**not**_ be able to start publishing your projects through AidStream until you enter all of the required information.
 
-You will need to establish the settings for your organisation in the following categories: 
+You will need to establish your organisation's settings for the following categories of information: 
 
 * Reporting Organisation Information
 * IATI Registry Information
@@ -11,11 +11,11 @@ You will need to establish the settings for your organisation in the following c
 
 ### Reporting Organisation Information
 
-This is the information of organisation that will be reporting their projects information into AidStream. The user has to enter this block of information only one and all the projects will use the same information while generating IATI compliant XML files for the projects.
+This is information about your organisation, which will be common to all your projects. You will only need to enter this information once, and all your projects will use this same organisational information when you generate IATI-compliant project XML files.
 
 1. **Organisation Name**
 
-   This is the name of organisation who is reporting their projects in AidStream.
+   This is the name of the organisation whose projects will be added to AidStream via this account.
 
 2. **Organisation Identifier**
 
@@ -23,7 +23,7 @@ This is the information of organisation that will be reporting their projects in
 
 3. **Organisation Type**
 
-   This is the type of the organisation as defined by the [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/).
+   This is the type of organisation, as defined by the [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/).
 
 
 ### IATI Registry Information
