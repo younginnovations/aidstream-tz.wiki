@@ -77,7 +77,7 @@ This field is required information.
 
 ### 12. Funding Organisation
 
-   There can be multiple funding organisations for a given project.
+   This is the organisation which provides funds to the project. There can be multiple funding organisations for a given project.
 
   **1. Organisation Name**
 
@@ -89,7 +89,7 @@ This field is required information.
 
 ### 13. Implementing Organisation*
 
-   There can be multiple funding organisations for a given project.
+   This is the organisation that physically carries out the project. There can be multiple funding organisations for a given project.
 
   **1. Organisation Name**
 
