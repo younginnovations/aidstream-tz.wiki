@@ -53,10 +53,8 @@ You can learn more about these options on the page, [[How to set up your Organis
 
    If you click on "**My Profile**", you will be taken to your profile page which displays your information and also the information of the organisation you are associated with. From your profile page you can do the following:
    
-      * Edit information
-      * Change your account's password
-
-   Learn more about your information management on page, [[How to manage My Profile?]].
+      511. Edit information
+      512. Change your account's password
 
    52. **Logout**
 
