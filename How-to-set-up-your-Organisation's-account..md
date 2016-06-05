@@ -1,4 +1,4 @@
-To start publishing your project data to the IATI registry, you need to add details to your new AidStream account. To do so, open the **Settings** page; you can access this page by clicking on **Settings** in the sidebar menu located along the left hand side of the screen.
+To start publishing your project data to the IATI registry, you need to add details to your new _AidStream Tanzania_ account. To do so, open the **Settings** page; you can access this page by clicking on **Settings** in the sidebar menu located along the left hand side of the screen.
 
 > **Please note:** You will _**not**_ be able to start publishing your projects through AidStream until you enter all of the required information.
 
@@ -38,7 +38,7 @@ You will need to first set up an IATI user account and then create a publisher a
 
 When creating an account on the IATI Registry, you will be asked to choose a Publisher ID. We recommend that you use the same identifier you have specified when setting up your AidStream account, as explained on the [_Registering an Organization_ userguide page here](https://github.com/younginnovations/aidstream-new/wiki). 
 
-#### 2. Enter your new IATI Registry information into AidStream
+#### 2. Enter your new IATI Registry information into AidStream 
 
 Once you have created an account in the IATI Registry you will need to enter the Publisher ID and API Key which IATI have provided you with into the AidStream 'Settings' page (see below).  
 
@@ -73,4 +73,4 @@ By setting these fields to default values in the **Default Values** section, you
 
 You can always override these values for any given project by using the **Override Activity Default** option, which you will find at the top right of the 'Project Overview' page.
 
-> Now that you have finished setting up your AidStream account and you're ready to publish your project data to the IATI Registry, learn [[How to Add and Edit a Project]].
+> Now that you have finished setting up your _AidStream Tanzania _account and you're ready to publish your project data to the IATI Registry, learn [[How to Add and Edit a Project]].
