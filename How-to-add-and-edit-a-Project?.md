@@ -43,7 +43,7 @@ This field is required information.
 
 ### 7. Sector*
 
-   These are the thematic categories where the project is operating on. Tz AidStream will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
+   These are the thematic categories where the project is operating on. _AidStream Tanzania _will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
 
 This field is required information.
 
