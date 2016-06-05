@@ -2,7 +2,6 @@
 2. [[How to set up your Organisation's account]]
 
    21. [[Reporting Organisation Information | How to set up your organisation's account#reporting-organisation-information]]
-[Reporting Organisation Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#reporting-organisation-information)
    22. [IATI Registry Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#iati-registry-information)
    23. [Automatically update option](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#automatically-udpate-option)
    24. [Default Values](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#default-values)
@@ -20,7 +19,7 @@
    42. [Add/Edit another Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#addedit-another-budgettransaction)
    43. [Delete Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#delete-budgettransaction)
 
-5. [[How to publish Project?]]
+5. [[How to Publish Projects]]
 
    51. [Publishing workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#publishing-workflow)
    52. [Manually publish project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manually-publish-project)
