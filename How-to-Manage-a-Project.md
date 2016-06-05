@@ -138,7 +138,7 @@ You can also create a duplicate of an existing project/activity. To duplicate a 
 1. Select **"Projects"** from the sidebar menu on the left of your screen. This will open a listing page showing all of your projects.
 2. In the **Actions** column, click on the 'paper' icon. This will automatically duplicate your project.
 
-![duplicate](https://cloud.githubusercontent.com/assets/8123056/15800344/2c732fec-2a96-11e6-94e4-a37191f172d8.png)
+![projduplicate](https://cloud.githubusercontent.com/assets/8123056/15805182/dd023302-2b41-11e6-963e-4d35181fffcb.png)
 
 After the duplicate project/activity has been created, you will be greeted with a **'success'** message.
 
