@@ -37,6 +37,8 @@ In the 'Project Overview' page (see above), you will find the option to add diff
   Funds received for use on the project itself, whether from an external or internal source, can be reported under this transaction type.    
 
 
+***
+
 In any of these **transaction** forms, you will have to provide the following information:
 
 ### 1. Transaction Reference
