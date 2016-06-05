@@ -1,29 +1,29 @@
-There are two types of users available on AidStream Tanzania. They are:
+There are two types of accounts available on _AidStream Tanzania_. They are:
 
-1. Organisation Admin
-2. Organisation User
+1. Admin Account
+2. User Account
 
-### 1. Organisation Admin
+### 1. Admin Account
 
-The Organisation Admin user has the right to use every functionality available under your Organisation. This user can add new users to the organisation with any of **Add, Edit, Delete and Publish** permissions.
+An Admin account has full access to all permission levels. This means that a user with an Admin account can add new users to the organisation, assign and edit the permission settings on those user accounts.
 
-### 2. Organisation User
+### 2. User Account
 
-New Organisation users can be created by the **Organisation Admin**. They then can only access the application according the permissions granted by **Organisation Admin**. Please note the **Settings** page is not available for Organisation Users.
+New users can only be created by a user with an **Admin** account. New users can only access the application according to the permissions granted to them by an **Admin** user. Please note the **Settings** page is not available to users with non-Admin accounts.
 
-Organisations not yet registered with AidStream can create an account with a default Admin by following our guidance on [registering a new Organisation](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Register-an-Organisation-account%3F).
+When an organisation initially registers with AidStream, the person who sets up the account will be made an Admin user by default. To set up an AidStream account, follow our guide which you can [find here](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Register-an-Organisation-account%3F).
 
-### Creating Organisation Users
+### Creating User Accounts
 
-To add new **Organisation Users**,the Organisation **Admin** should go to **Users list** page by clicking on **'Users'** in the **Main Menu** to the left. On the **User List** page, click the **Add a user** button to create a new user under your organisation.
+To add new users to an organisation's AidStream account, the organisation's **Admin User** should go to the **User List** page by clicking on **'Users'** in the **Main Menu** to the left. Once on the **User List** page, click the **Add a User** button to create a new user account for your organisation.
 
 ![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876884/64b5733c-ed2f-11e5-8efc-e9ffbb22583a.jpeg)
 
-Clicking on the **'Add a user'** button will direct you to a form that you need to complete with the new user's information. Once you enter user's information, click the **'Sign Up'** button to create the user, or you can click **Cancel** to return to the **User List** page.
+Clicking on the **'Add a User'** button will direct you to a form where you can add information about the new user. Once you have entered all of the information on a new user, click the **'Sign Up'** button to create the user account, or click **Cancel** to return to the **User List** page.
 
 ![Create User Form](https://cloud.githubusercontent.com/assets/13153240/13875047/a74beef8-ed23-11e5-96b8-8cf2af7ff9b4.jpeg)
 
-Once the user is created, you will be redirected to **User List** page with a **'success message'**. Now the new **User** can be created by clicking the **'Add a user'** button(see below). Users can be viewed by clicking on **View icon** and deleted by clicking **Delete Icon** (see below).
+Once the new user has been created, you will be redirected to the **User List** page with a **'success'** message. Now the new user can be created by clicking the **'Add a user'** button(see below). Users can be viewed by clicking on **View icon** and deleted by clicking **Delete Icon** (see below).
 
 ![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876349/99ddc9fa-ed2b-11e5-916a-64ec7070d70e.jpeg)
 
