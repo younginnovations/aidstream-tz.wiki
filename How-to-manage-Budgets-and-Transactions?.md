@@ -65,34 +65,37 @@ In any of these **transaction** forms, you will have to provide the following in
 
    This field displays the name of the organisation benefitting financially from the transaction in question.
 
-After you have added transactions, you will be redirected to the 'Project Overview' page.
+
+
+After you have added transactions, you will be redirected to the updated 'Project Overview' page.
 
 # Add/Edit another Budget/Transaction
 
-When you hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right.
+When you hover over a type of Budget/Transaction on the 'Project Overview' page, you will see a pen icon to the right.
 
 ![addanother](https://cloud.githubusercontent.com/assets/8123056/15800551/35492422-2a9c-11e6-8f40-332b02759c56.png)
 
-Please click on it; it will take to the form where,
+If you click on it, it will take to a single form where you can;
 
-1. You can **edit** the transaction information you have already added.
-2. You can also **Add Another Budget/Transaction** by clicking on a add button which you can find above the **Save** button.
-3. After you have added budget/transactions and/or edited budget/transaction information, click on the blue **Save** button to save the changes you made.
+1. **Edit** the transaction information you have already added.
+2. **Add Another Budget/Transaction** by clicking on the 'Add' button, which you will find above the **Save** button.
+
+After you have added budget/transactions and/or edited budget/transaction information, click on the blue **Save** button to save the changes you made.
 
 ![edit-add](https://cloud.githubusercontent.com/assets/8123056/15800599/5a7aa8d2-2a9d-11e6-9231-ea1f406f8f65.png)
 
 # Delete Budget/Transaction
 
-There are two ways to delete budget/transaction.
+There are two ways to delete a budget/transaction element.
 
 1. **To delete a single budget/transaction**
-   Hover over a type of Budget/Transaction in the project overview page, you will see a pen icon to the right. Please click on it; it will take to the form of that transaction type. In the form, you will find a bin icon. If you click on this bin icon, the particular transaction will be deleted.
+   Hover over a type of Budget/Transaction in the 'Project Overview' page - you will see a pen icon to the right. If you click on it, the form for that transaction type will load. Within the form itself, you will find a bin icon. If you click on this bin icon, this individual transaction will be deleted.
 
 ![delete2](https://cloud.githubusercontent.com/assets/8123056/15800665/3447544c-2a9f-11e6-993c-71aeb12ec82d.png)
 
-2. **To completely delete all of the Budget/Transaction of a particular type**
-   Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type.
+2. **To delete all of the Budget/Transaction elements of a particular type**
+   Hover over a type of Transaction in the project overview page, you will see a cross icon to the right. If you click on this icon, you will delete all of the transaction of that type. For example, you could delete all 'Expenditure' transactions at once, or all 'Disbursement' transactions at once. 
 
 ![delete](https://cloud.githubusercontent.com/assets/8123056/15800652/ce772804-2a9e-11e6-8ef0-140ffc90b529.png)
 
-> Great Work! You have learnt how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
+> Great work! You have now learned how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
