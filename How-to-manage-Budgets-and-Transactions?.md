@@ -2,27 +2,27 @@
 
 # Add Budget
 
-In the project overview page (see screenshot above), you will find the option to add **Budget**. The **Budget** has the following information:
+In the project overview page (see screenshot above), you will find the option to **Add Budget**. The **Budget** form requests the following information:
 
 ### 1. Budget start date
 
-   The start of the budget period.
+   The start of the period to which this budget is assigned.
 
 ### 2. Budget end date
 
-   The end of the budget period.
+   The end of the period to which this budget is assigned.
 
 ### 3. Amount
 
-   This is the amount of the budget for the project.
+   This is the amount of budget assigned to the project in question.
 
 ### 4. Currency
 
-   This is the currency of the budget amount.
+   This is the currency in which the budget has been assigned.
  
 # Add transaction
 
-In the project overview page (see above), you can find options to add **Transactions**. You can add **transactions** of following types:
+In the 'Project Overview' page (see above), you will find the option to add **Transactions**. You can add **transactions** of following types:
 
 ### 1. Disbursement
 
