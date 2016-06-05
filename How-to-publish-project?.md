@@ -14,7 +14,7 @@ After the project information has been verified, click on the "Mark as verified"
 
 Then the "Mark as published" button to publish your project.
 
-![projectpublish](https://cloud.githubusercontent.com/assets/8123056/15804175/48b964de-2b20-11e6-8b5e-b8f6f504e178.png)
+![ppublish](https://cloud.githubusercontent.com/assets/8123056/15804183/86983a64-2b20-11e6-85ef-99a5f48cee82.png)
 
 You will see a message to confirm that you want to publish your project, after you click on **'Yes'**, an IATI XML file will be generated.
 
