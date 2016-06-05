@@ -1,4 +1,4 @@
-There are two types of users available on AidStream. They are:
+There are two types of users available on AidStream Tanzania. They are:
 
 1. Organisation Admin
 2. Organisation User
@@ -11,7 +11,7 @@ The Organisation Admin user has the right to use every functionality available u
 
 New Organisation users can be created by the **Organisation Admin**. They then can only access the application according the permissions granted by **Organisation Admin**. Please note the **Settings** page is not available for Organisation Users.
 
-Organisations not yet registered with AidStream can create an account with a default Admin by following our guidance on [registering a new Organisation](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation).
+Organisations not yet registered with AidStream can create an account with a default Admin by following our guidance on [registering a new Organisation](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Register-an-Organisation-account%3F).
 
 ### Creating Organisation Users
 
