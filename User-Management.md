@@ -23,17 +23,17 @@ Clicking on the **'Add a User'** button will direct you to a form where you can 
 
 ![Create User Form](https://cloud.githubusercontent.com/assets/13153240/13875047/a74beef8-ed23-11e5-96b8-8cf2af7ff9b4.jpeg)
 
-Once the new user has been created, you will be redirected to the **User List** page with a **'success'** message. Now the new user can be created by clicking the **'Add a user'** button(see below). Users can be viewed by clicking on **View icon** and deleted by clicking **Delete Icon** (see below).
+Once the new user has been created, you will be redirected to the **User List** page with a **'success'** message. After the creation of the first non-admin user, the **'Add a User'** button will move to the top right corner (see below). To view the account details for any user, click on the **View** icon and to delete a user, click the **Delete** icon (see below).
 
 ![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876349/99ddc9fa-ed2b-11e5-916a-64ec7070d70e.jpeg)
 
 ### Updating User Information
 
-User's information, including their permissions can be edited on the **User Profile** page. From this page, the Organisation Admin can **Reset Password** and **Add/Edit Permissions**.
+User information, including permission levels, can be edited via the **User Profile** page. From this page, an Admin user can reset passwords and add/edit permissions.
 
 ![User View](https://cloud.githubusercontent.com/assets/13153240/13876437/6ba93988-ed2c-11e5-94aa-cd68dd6653e1.jpeg)
 
-* Clicking on the **Reset Password** button will load the **Reset User Password** page. Enter a **New Password** and **Confirm the Password**. Then, click **Submit** to reset the password.
+* Clicking on the **'_Reset Password'_** button will load the **Reset User Password** page. Enter a **New Password** and then **Confirm the Password**. Then, click **Submit** to reset the password.
 
 * Clicking on the **Add/Edit Permission** will display pop-up dialog. Click on the check boxes then click **Submit** to set **User Permissions**.
 
