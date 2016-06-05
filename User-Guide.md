@@ -1,7 +1,8 @@
-1. [[How to Register an Organisation account?]]
-2. [[How to set up your Organisation's account.]]
+1. [[How to Register an Organisation account]]
+2. [[How to set up your Organisation's account]]
 
-   21. [Reporting Organisation Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#reporting-organisation-information)
+   21. [[Reporting Organisation Information | How to set up your organisation's account#reporting-organisation-information]]
+[Reporting Organisation Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#reporting-organisation-information)
    22. [IATI Registry Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#iati-registry-information)
    23. [Automatically update option](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#automatically-udpate-option)
    24. [Default Values](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#default-values)
