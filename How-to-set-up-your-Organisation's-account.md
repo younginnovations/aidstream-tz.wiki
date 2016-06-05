@@ -59,7 +59,7 @@ You will be asked if you want AidStream to automatically update the IATI Registr
 
 To enable automatic updates, select the ‘**Yes**’ option in the AidStream settings page (see above). 
 
-If you choose to leave this option as ‘**No**’, you will have to manually publish files and changes from AidStream to the IATI Registry. The IATI XML files will be generated for you, but you will have to then manually select and publish these files to the IATI Registry. You can learn how to do this [[here | How to Publish Projects#manual-publishing]].
+If you choose to leave this option as ‘**No**’, you will have to manually publish files from AidStream to the IATI Registry. The IATI XML files will be generated for you once you have completed the 4-step process which takes your project from 'draft' to 'published'. At this point, your files are published only within the AidStream system but you will have to then manually select and publish these files to the IATI Registry. You can learn how to do this [[here | How to Publish Projects#manual-publication]].
 
 
 ### Default Values
