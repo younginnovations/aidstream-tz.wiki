@@ -1,5 +1,5 @@
 1. [[How to Register an Organisation account?]]
-2. [[How to set up your Organisation account?]]
+2. [[How to set up your Organisation's account.]]
 
    21. [Reporting Organisation Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#reporting-organisation-information)
    22. [IATI Registry Information](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation's-account.#iati-registry-information)
