@@ -45,7 +45,7 @@ You can learn more about these by visiting our [[User Management]] page.
    * Automatically Update option
    * Default Values
    
-You can learn more about these options on the page, [[How to Set Up Your Organisation Account]].
+You can learn more about these options on the page, [[How to Set Up Your Organisation's Account]].
 
 ### 6. User Menu
 
