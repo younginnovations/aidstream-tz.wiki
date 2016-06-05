@@ -15,4 +15,4 @@
 
 [[User Management]]  
 
-[[How to manage my information?]]  
+[[How to manage My Profile?]]  
