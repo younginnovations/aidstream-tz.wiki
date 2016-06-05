@@ -7,25 +7,25 @@ To add a project:
 
 ![add-project](https://cloud.githubusercontent.com/assets/8123056/15800204/a2f9e326-2a92-11e6-9424-df4415b76653.png)
 
-This will open up a form for you to add **general information** about the project. The **general information** about a project includes:
+This will open up a form for you to add **general information** about the project. The **general information** section of a project's information includes:
 
 ### 1. Project Identifier*
 
-   The project identifier is the reference number that is assigned to the project by the organisation. This identifier is concatenated with organisation-identifier to generate unique IATI Identifier - which will be unique among all the projects (IATI activities) that will be published to the registry.
+   The _Project Identifier_ is the reference number that is assigned to the project by the organisation. This identifier is concatenated with _organisation-identifier_ to generate a unique IATI Identifier for the project which will ensure that each new project is unique among all the projects (IATI activities) published to IATI's registry.
 
-   This is a required information.
+   This field is required information.
 
 ### 2. Project Title*
 
-   This is the title of the project that the CSO has implemented or is implementing. This will be mapped with the Title element of the standard.
+   This is the title of the project which the CSO has implemented or is implementing. This will be mapped with the Title element of the standard.
 
-This is a required information.
+This field is required information.
 
 ### 3. General Description*
 
    This is the general overview of the project. This will be mapped to the description of the IATI standard with the description type “General” (code=1).
 
-This is a required information.
+This field is required information.
 
 ### 4. Objectives
 
@@ -39,19 +39,19 @@ This is a required information.
 
    This is the current status of the project being entered. This will list 6 options as defined in the [ActivityStatus codelist](http://iatistandard.org/202/codelists/ActivityStatus/).
 
-This is a required information.
+This field is required information.
 
 ### 7. Sector*
 
    These are the thematic categories where the project is operating on. Tz AidStream will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
 
-This is a required information.
+This field is required information.
 
 ### 8. Start Date*
 
    This is the start date of the project and will be mapped to the activity-date of the standard with the type “Actual Start” (code=2).
 
-This is a required information.
+This field is required information.
 
 ### 9. End Date
 
@@ -61,7 +61,7 @@ This is a required information.
 
    These are the countries where the project is being implemented. Tanzania will be the selected by default. There are Tanzania CSOs who are operating in neighbouring countries as well. They will be able to select the country of their working here.
 
-This is a required information.
+This field is required information.
 
 ### 11. Location
 
