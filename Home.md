@@ -1,2 +1,2 @@
 
-[[Tz Aidstream User Guide | User Guide]]
+[[Aidstream Tanzania User Guide | User Guide]]
