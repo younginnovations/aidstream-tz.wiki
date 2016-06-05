@@ -34,7 +34,7 @@ In the 'Project Overview' page (see above), you will find the option to add diff
 
 ### 3. Incoming Funds
 
-  Funds received for use on the project itself, whether from an external or internal source, can be reported under this transaction type.
+  Funds received for use on the project itself, whether from an external or internal source, can be reported under this transaction type.    
 
 
 In any of these **transaction** forms, you will have to provide the following information:
