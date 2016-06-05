@@ -12,7 +12,7 @@
    32. [Duplicate a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#duplicate-a-project)
    33. [Edit a project](https://github.com/younginnovations/aidstream-tz/wiki/How-to-add-and-edit-a-Project%3F#edit-a-project)
 
-4. [[How to manage Budgets and Transactions?]]
+4. [[buget | How to manage Budgets and Transactions?]]
 
    40. [Add Budget](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-budget)
    41. [Add Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-transaction)
@@ -28,5 +28,3 @@
 ## [[Get to know the Dashboard]]
 
 [[User Management]]  
-
-[[How to manage my information?]] 
