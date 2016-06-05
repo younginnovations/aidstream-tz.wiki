@@ -179,8 +179,14 @@ To delete a project,
 This is an option for you to override the default values for the project you are on. To do this,
 
 1. Click on "**Override Project Default values**" which you will find on the project overview page to the top right.
+
+   ![override default](https://cloud.githubusercontent.com/assets/8123056/15804456/7c1bb752-2b28-11e6-9278-645f1edb832e.png)
+
 2. It will take you to a form with **Default currency** and **Default language**, you can make changes here.
 3. Then click on the blue button that says, "**Override**".
+
+![project defaults form](https://cloud.githubusercontent.com/assets/8123056/15804457/7e54789c-2b28-11e6-9f50-03862a50dcac.png)
+
 
 After you have done this, the default values for this project will be overridden from what you have set the values on the settings page.
 
