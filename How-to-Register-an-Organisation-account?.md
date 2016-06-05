@@ -10,10 +10,10 @@ To start publishing information on your projects through AidStream, you will fir
 
 When completing the registration form, you will be asked for an **Organisation User Identifier**. This refers to the unique prefix which will be added to the username of each AidStream user at your organisation. When creating your **Organisation User Identifier**, we recommend that you use an abbreviation of your organisation’s name. For example if your organisation is 'Acme Bellus Foundation', your Organisation User Identifier might be 'abf', depending upon its availability. 
 
-* After completing all the required fields, click on the register button and you're done creating an organisation on AidStream.
+* After completing all the required fields, click on the 'Register' button and you're done creating an organisation on AidStream.
 
-* Once registered, you can log into AidStream using the registered credentials on the [login page](http://tz.aidstream.org/auth/login).
+* Once registered, you can log into AidStream via the [login page](http://tz.aidstream.org/auth/login), using your new credentials.
 
 ![login](https://cloud.githubusercontent.com/assets/8123056/14168953/c95f4bcc-f744-11e5-8bcd-93d776f011ba.png)
 
-> Now that you are registered, [learn how to add organisation information to your account to start publishing your projects to the IATI registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation-account%3F)
+> Now that you are registered, [learn about the next steps you need to take to start publishing your projects to the IATI registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-set-up-your-Organisation-account%3F)
