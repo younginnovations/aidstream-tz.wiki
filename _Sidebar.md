@@ -14,5 +14,3 @@
 ### [[Get to know the Dashboard]]  
 
 [[User Management]]  
-
-[[How to manage My Profile?]]  
