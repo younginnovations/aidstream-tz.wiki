@@ -56,7 +56,7 @@ You can learn more about these options on the page, [[How to set up your Organis
       * Edit information
       * Change your account's password
 
-Learn more about your information management on page, [[How to manage My Profile?]].
+   Learn more about your information management on page, [[How to manage My Profile?]].
 
    52. **Logout**
 
