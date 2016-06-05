@@ -8,7 +8,7 @@
 
 [[How to Manage Budgets and Transactions]]  
 
-[[How to Publish Project?]]
+[[How to Publish Project]]
 
 ---
 ### [[Get to know the Dashboard]]  
