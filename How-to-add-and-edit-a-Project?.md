@@ -85,7 +85,7 @@ This field is required information.
 
   **2. Organisation Type**
 
-   This is the type of the organisation. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by IATI contains 10 organisation types, for e.g. government, international NGO, private sector and so on.
+   This is the type of organisation that funded the project. The [OrganisationType codelist](http://iatistandard.org/202/codelists/OrganisationType/) as defined by IATI contains 10 organisation types, for e.g. government, international NGO, private sector and so on.
 
 ### 13. Implementing Organisation*
 
