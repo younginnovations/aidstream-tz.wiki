@@ -11,7 +11,7 @@ An Admin account has full access to all permission levels. This means that a use
 
 New users can only be created by a user with an **Admin** account. New users can only access the application according to the permissions granted to them by an **Admin** user. Please note the **Settings** page is not available to users with non-Admin accounts.
 
-When an organisation initially registers with AidStream, the person who sets up the account will be made an Admin user by default. To set up an AidStream account, follow our guide which you can [find here](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Register-an-Organisation-account%3F).
+When an organisation initially registers with AidStream, the person who sets up the account will be made an Admin user by default. To set up an AidStream account, follow our guide which you can [find here](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Register-an-Organisation-account).
 
 ### Creating User Accounts
 
