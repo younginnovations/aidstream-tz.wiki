@@ -60,4 +60,4 @@ You can learn more about these options on the page, [[How to Set Up Your Organis
 
    52. **Logout**
 
-   If you click on "**Logout**" you will be logged out from your account and redirected to the [homepage](http://tz.aidstream.org)
+   If you click on "**Logout**" you will be logged out from your account and redirected to the [homepage](http://tz.aidstream.org).
