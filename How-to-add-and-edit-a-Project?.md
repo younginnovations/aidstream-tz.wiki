@@ -1,9 +1,9 @@
 # Add a project
 
-To add a project,
+To add a project:
 
-1. Click on **'Add a Project'** on top right of your screen.
-2. If you haven't added any project, you will also find a blue **'Add a Project'** button in the **Projects** page.
+1. Click on **'Add a Project'** in the top right of your AidStream <WHICH> screen.
+2. If you haven't added any projects yet, you will also find a blue **'Add a Project'** button on the **Projects** page.
 
 ![add-project](https://cloud.githubusercontent.com/assets/8123056/15800204/a2f9e326-2a92-11e6-9424-df4415b76653.png)
 
