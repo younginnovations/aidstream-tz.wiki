@@ -1,8 +1,8 @@
 To start publishing information on your projects through AidStream, you will first need to register your organisation by following these steps:
 
-* On the [AidStream homepage](http://tz.aidstream.org), click on the blue 'Login/Register' button in the top right hand corner and complete the [registration form](http://tz.aidstream.org/auth/register) to set your organisation up with an _AidStream Tanzania_ account.
+* On the [AidStream homepage](http://tz.aidstream.org), click on the blue 'Login/Register' button in the top right hand corner.
 
-* You can also access the [registration page](http://tz.aidstream.org/auth/register) by clicking on the 'Login/Register' button located on the top right corner. Once on the [login page](http://tz.aidstream.org/auth/login), scroll down and click on '[Create an account](http://tz.aidstream.org/auth/register)'which will take you to the [Registration form](http://tz.aidstream.org/auth/register) (as shown below)
+* Once on the [login page](http://tz.aidstream.org/auth/login), scroll down to below the login box and click on the '[Create an account](http://tz.aidstream.org/auth/register)' link, which will take you to the [Registration form](http://tz.aidstream.org/auth/register) (as shown below)
 
 ![registration-form](https://cloud.githubusercontent.com/assets/8123056/14168842/3c55425e-f744-11e5-86b9-f1514e502013.png)
 
