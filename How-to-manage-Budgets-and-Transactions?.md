@@ -2,7 +2,7 @@
 
 # Add Budget
 
-In the project overview page (see above), you can find option to add **Budget**. The **Budget** has the following information:
+In the project overview page (see screenshot above), you will find the option to add **Budget**. The **Budget** has the following information:
 
 ### 1. Budget start date
 
