@@ -2,7 +2,7 @@ Dashboard has the following elements,
 
 ### 1. Projects
 
-   This is the page where all the projects you have added are listed. From this page, you have the option to
+   This page displays all the projects you have added. From this page, you have the option to
 
    11. **View a project**
    12. **Delete a project**
@@ -13,51 +13,51 @@ Dashboard has the following elements,
 
 ### 2. Published files
 
-   This is the page where you will find the IATI XML file containing all of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed in the "[[how to publish project?]]" page.
+   This is the page where you will find the single IATI XML file containing each of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed on the "[[How to Publish Project]]" page.
 
 The steps you have to follow to manually publish your XML file are as follows:
 
-   21. Select **Published files** in the sidebar menu on the left of your screen.
+   21. Select **Published Files** in the sidebar menu on the left of your screen.
    22. Once this page opens, select the XML file/s you want to publish to the Registry
-   23. Click the **Publish Projects To IATI** button which you will find at the top right of the page.
+   23. Click the **Publish Projects to IATI** button which you will find at the top right of the page.
 
 
 ### 3. Users
 
-   This is the page where you can manage users of your organisation account. There are three actions you can take,
+   This is the page where you can manage the user accounts associated with your organisation. There are three actions you can take on this page:
 
-   31. Add a new user
-   32. View/Edit user information
-   33. Delete user
+   31. Add a New User
+   32. View/Edit User Information
+   33. Delete User
 
-You can learn more about these on [[User Management]].
+You can learn more about these by visiting our page about [[User Management]].
 
 ### 4. Downloads
 
-   This is a feature that will download all your project's information in a single CSV file **on click**.
+   This feature allows you to download information on all of your projects into a single CSV file **on click**.
 
 ### 5. Settings
 
-   This is the page containing the setting options of your account. They are,
+   This is the page containing the 'setting' options for your account. These are:
 
    * Reporting Organisation Information
    * IATI Registry Information
    * Automatically Update option
    * Default Values
    
-You can learn more about these options on the page, [[How to set up your Organisation account?]].
+You can learn more about these options on the page, [[How to Set Up Your Organisation Account]].
 
-### 6. User menu
+### 6. User Menu
 
-   When you hover over the user icon on the top right of your screen, you will get the following two options:
+   When you hover over the '_User_' icon in the top right of your screen, you will see the following two options:
 
    51. **My Profile**
 
-   If you click on "**My Profile**", you will be taken to your profile page which displays your information and also the information of the organisation you are associated with. From your profile page you can do the following:
+   If you click on "**My Profile**", you will be taken to your profile page where you can see your personal user information and key information about the organisation your account is associated with. From your profile page you can do the following:
    
       511. Edit information
-      512. Change your account's password
+      512. Change your account password
 
    52. **Logout**
 
-   If you click on "**Logout**" you will logged out from your account and you will be taken to the [homepage](http://tz.aidstream.org)
+   If you click on "**Logout**" you will be logged out from your account and redirected to the [homepage](http://tz.aidstream.org)
