@@ -10,7 +10,7 @@ To start publishing information on your projects through AidStream, you will fir
 
 When completing the registration form, you will be asked for an **Organisation User Identifier**. This refers to the unique prefix which will be added to the username of each AidStream user at your organisation. When creating your **Organisation User Identifier**, we recommend that you use an abbreviation of your organisation’s name. For example if your organisation is 'Acme Bellus Foundation', your Organisation User Identifier might be 'abf', depending upon its availability. 
 
-* After completing all the required fields, click on the 'Register' button and you're done creating an organisation on AidStream.
+* After completing all the required fields, click on the 'Register' button - you have now set up your organisation's _AidStream Tanzania_ account.
 
 * Once registered, you can log into AidStream via the [login page](http://tz.aidstream.org/auth/login), using your new credentials.
 
