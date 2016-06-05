@@ -2,7 +2,7 @@
 
 To add a project:
 
-1. Click on **'Add a Project'** in the top right of your AidStream <WHICH> screen.
+1. Click on **'Add a Project'** in the top right of your screen.
 2. If you haven't added any projects yet, you will also find a blue **'Add a Project'** button on the **Projects** page.
 
 ![add-project](https://cloud.githubusercontent.com/assets/8123056/15800204/a2f9e326-2a92-11e6-9424-df4415b76653.png)
@@ -43,7 +43,7 @@ This field is required information.
 
 ### 7. Sector*
 
-   These are the thematic categories where the project is operating on. _AidStream Tanzania _will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
+   These are the thematic categories where the project is operating. _AidStream Tanzania _ will use only the [DAC 3 Digit Sector codelist](http://iatistandard.org/202/codelists/SectorCategory/).
 
 This field is required information.
 
