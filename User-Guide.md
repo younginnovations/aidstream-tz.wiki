@@ -15,15 +15,15 @@
 
 4. [[How to Manage Budgets and Transactions]]
 
-   40. [Add Budget](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-budget)
-   41. [Add Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#add-transaction)
-   42. [Add/Edit Another Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#addedit-another-budgettransaction)
-   43. [Delete Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F#delete-budgettransaction)
+   40. [Add Budget](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-Budgets-and-Transactions#add-budget)
+   41. [Add Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-Budgets-and-Transactions#add-transaction)
+   42. [Add/Edit Another Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-Budgets-and-Transactions#addedit-another-budgettransaction)
+   43. [Delete Budget/Transaction](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-Budgets-and-Transactions#delete-budgettransaction)
 
 5. [[How to Publish Projects]]
 
-   51. [Publishing Workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#publishing-workflow)
-   52. [Manual Publication](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F#manual-publication)
+   51. [Publishing Workflow](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project#publishing-workflow)
+   52. [Manual Publication](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project#manual-publication)
 
 ---
 ## [[Get to know the Dashboard]]
