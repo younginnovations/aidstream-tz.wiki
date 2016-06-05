@@ -190,4 +190,4 @@ To override the default values for a project you are creating, follow these step
 
 The pre-defined default values set at the organisational level will now be overridden for **this project,** replaced by the new values you have set.
 
-> Great! You now know how to add, duplicate, edit and delete projects. Next [learn how to add Budgets and Transactions](https://github.com/younginnovations/aidstream-tz/wiki/How-to-manage-Budgets-and-Transactions%3F).
+> Great! You now know how to add, duplicate, edit and delete projects. Next [[learn how to add Budgets and Transactions | How to Manage Budgets and Transactions]].
