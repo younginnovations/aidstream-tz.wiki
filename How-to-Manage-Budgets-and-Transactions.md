@@ -98,4 +98,4 @@ There are two ways to delete a budget/transaction element.
 
 ![delete](https://cloud.githubusercontent.com/assets/8123056/15800652/ce772804-2a9e-11e6-8ef0-140ffc90b529.png)
 
-> Great work! You have now learned how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project%3F)
+> Great work! You have now learned how to add, edit and delete budget/transactions. Now that you have added all the information related to a project, [learn how to publish your project to the IATI Registry](https://github.com/younginnovations/aidstream-tz/wiki/How-to-publish-project)
