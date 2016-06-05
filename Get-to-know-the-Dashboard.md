@@ -9,6 +9,8 @@ Dashboard has the following elements,
    13. **Edit a project**
    14. **Duplicate a project**
 
+![plist](https://cloud.githubusercontent.com/assets/8123056/15804249/06cc517e-2b22-11e6-9002-f93c4a03797f.png)
+
 ### 2. Published files
 
    This is the page where you will find the IATI XML file containing all of your published projects. From this page, you can manually publish your XML file to the IATI Registry. The process to manually publish your XML file has been discussed in the "[[how to publish project?]]" page.
