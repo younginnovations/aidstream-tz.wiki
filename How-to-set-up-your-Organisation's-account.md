@@ -71,6 +71,6 @@ There are two fields of information for which you can define the value at the ou
 
 By setting these fields to default values in the **Default Values** section, you will not need to spend time re-entering them each time you add a new project.
 
-You can always override these values for any given project by using the **Override Activity Default** option, which you will find at the top right of the 'Project Overview' page.
+You can always override these values for any given project by using the **Override Project Default Values** option, which you will find at the top right of the 'Project Overview' page. [Learn how to do this here](https://github.com/younginnovations/aidstream-tz/wiki/How-to-Manage-a-Project#override-a-projects-default-values).
 
 > Now that you have finished setting up your _AidStream Tanzania_ account and you're ready to publish your project data to the IATI Registry, [[learn how to add a project | How to Manage a Project]].
