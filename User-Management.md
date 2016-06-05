@@ -33,8 +33,8 @@ User information, including permission levels, can be edited via the **User Prof
 
 ![User View](https://cloud.githubusercontent.com/assets/13153240/13876437/6ba93988-ed2c-11e5-94aa-cd68dd6653e1.jpeg)
 
-* Clicking on the **'_Reset Password'_** button will load the **Reset User Password** page. Enter a **New Password** and then **Confirm the Password**. Then, click **Submit** to reset the password.
+* Clicking on the **'_Reset Password'_** button will load the **Reset User Password** page. Enter a **new password** and **confirm the password**. Then click **Submit** to finalise the reset.
 
-* Clicking on the **Add/Edit Permission** will display pop-up dialog. Click on the check boxes then click **Submit** to set **User Permissions**.
+* Clicking on the **'_Add/Edit Permission_'** button will display a pop-up dialog box. Select from the list of check boxes, then click the **'_Submit_'** button to set the **permissions** for that user.
 
 ![User Permission Dialog](https://cloud.githubusercontent.com/assets/13153240/13876528/06e86c02-ed2d-11e5-8760-51df2b8db9df.jpeg)
