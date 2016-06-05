@@ -20,7 +20,7 @@ In the project overview page (see screenshot above), you will find the option to
 
    This is the currency in which the budget has been assigned.
  
-# Add transaction
+# Add Transaction
 
 In the 'Project Overview' page (see above), you will find the option to add different kinds of transactions. You can add "transactions" of following types:
 
@@ -41,29 +41,29 @@ In any of these **transaction** forms, you will have to provide the following in
 
 ### 1. Transaction Reference
 
-   This is your organisation's internal reference for the transaction, which links this transaction back to your financial management system and keeps track of your transactions.
+   This field should contain your organisation's internal reference for the transaction, which links this transaction back to your financial management system and keeps track of your transactions.
 
 ### 2. Transaction Date
 
-   This is the date on which transaction itself took place.
+   This field is for the date on which the transaction itself took place.
 
 ### 3. Amount
 
-   This is the amount of the transaction that the organisation has received from the funding organisation.
+   This field should be filled with the amount received under this transaction by the organisation, usually from the funding organisation.
 
 ### 4. Currency
 
-   This is the currency of the transaction.
+   This field shows the currency in which the funds were received, disbursed or spent.
 
 ### 5. Description
 
-   This is the description of the transaction.
+   This field should be filled with a brief, accurate and user-friendly description of the transaction.
 
 ### 6. Receiver Organisation
 
-   This is the name of the organisation receiving the money from the transaction.
+   This field displays the name of the organisation benefitting financially from the transaction in question.
 
-After you have added transactions, you will be redirected to the Project overview page.
+After you have added transactions, you will be redirected to the 'Project Overview' page.
 
 # Add/Edit another Budget/Transaction
 
