@@ -51,7 +51,9 @@ The API key is clearly marked and looks like a series of numbers and letters, co
 
 Copy your API Key and paste it into the correct field in AidStream’s **IATI Registry Information** settings page below:
 
-<Settings page image here>
+![settings](https://cloud.githubusercontent.com/assets/8123056/15818004/a34f205c-2bfa-11e6-8d7d-01e7c006b8e8.png)
+
+> Please get in touch with us at support@aidstream.org for any issues related to the IATI Registry so that we can work on with you separately to resolve the issue.
 
 ### Automatic Update option
 
